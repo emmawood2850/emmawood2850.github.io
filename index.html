@@ -4,22 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تعليق صوتي عربي في نفس اليوم</title>
-<meta name="description" content="ابعت النص، وخد تعليق صوتي عربي جاهز في نفس اليوم. عينة 20 ثانية مجانية قبل الدفع، والدفع على المحفظة بعد الموافقة.">
+<meta name="description" content="تعليق صوتي عربي بالذكاء الاصطناعي: فصحى أو مصري، عينة مجانية 20 ثانية، وتسليم في نفس اليوم. من 250 جنيه.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="تعليق صوتي عربي في نفس اليوم">
-<meta property="og:description" content="عينة 20 ثانية مجانية قبل الدفع. فصحى أو مصري، تسليم في نفس اليوم.">
-<meta property="og:image" content="https://emmawood2850.github.io/mic.jpg">
+<meta property="og:description" content="عينة مجانية 20 ثانية قبل الدفع. فصحى أو مصري، تسليم في نفس اليوم.">
+<meta property="og:image" content="https://emmawood2850.github.io/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #251f21;
-    --ink-2: #585254;
-    --hairline: #eae9ea;
-    --teal: #4f8d7d;
-    --sand: #f4efec;
+    --ink: #1c1719;
+    --ink-2: #5d5658;
+    --hairline: #ebe8e6;
+    --teal: #3f8471;
+    --teal-soft: #eef4f1;
+    --sand: #f7f3f0;
     --page: #ffffff;
   }
   * { box-sizing: border-box; }
@@ -29,173 +30,186 @@
     color: var(--ink);
     font-family: "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
     font-size: 17px;
-    line-height: 1.85;
+    line-height: 1.9;
     -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
   }
-  .page {
-    background: var(--page);
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 28px 20px 40px;
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 18px; }
+  @media (min-width: 760px) { .wrap { padding: 0 24px; } }
+
+  header.top { padding: 30px 0 0; }
+  .mark {
+    display: inline-flex; align-items: center; gap: 9px;
+    font-weight: 700; font-size: 15px; color: var(--ink-2); letter-spacing: .2px;
   }
-  @media (min-width: 820px) {
-    body { padding: 40px 24px; }
-    .page { border-radius: 24px; padding: 48px 56px 56px; box-shadow: 0 2px 24px rgba(37,31,33,.06); }
-  }
+  .mark .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--teal); }
+
   h1 {
-    font-size: clamp(30px, 8vw, 44px);
-    line-height: 1.25;
-    font-weight: 800;
-    margin: 0 0 8px;
-    letter-spacing: -0.01em;
+    font-size: clamp(30px, 9vw, 46px);
+    line-height: 1.3;
+    font-weight: 900;
+    margin: 18px 0 12px;
+    letter-spacing: -.01em;
   }
-  .fact {
-    display: inline-block;
-    color: var(--teal);
-    font-weight: 700;
-    font-size: 16px;
-    margin: 0 0 14px;
+  h1 em { font-style: normal; color: var(--teal); }
+  .sub {
+    font-size: 16.5px; color: var(--ink-2); margin: 0 0 22px; line-height: 1.8;
   }
-  .lead { font-size: 19px; color: var(--ink); margin: 0 0 26px; }
-  .hero { width: 100%; height: auto; display: block; border-radius: 20px; background: var(--sand); }
-  .caption { font-size: 13px; color: var(--ink-2); margin: 8px 0 26px; }
-  h2 {
-    font-size: 23px;
-    font-weight: 800;
-    margin: 38px 0 14px;
-    line-height: 1.4;
-  }
-  .note {
-    background: var(--sand);
-    border-radius: 16px;
-    padding: 18px 20px;
-    margin: 0 0 6px;
-  }
-  .note strong { display: block; font-weight: 800; margin-bottom: 6px; font-size: 17px; }
-  .note p { margin: 0; color: var(--ink); font-size: 16px; }
-  .prices { border-top: 1px solid var(--hairline); }
-  .price-row {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 14px;
-    padding: 16px 0;
-    border-bottom: 1px solid var(--hairline);
-  }
-  .price-row .what { font-weight: 700; }
-  .price-row .sub { display: block; font-weight: 400; color: var(--ink-2); font-size: 15px; line-height: 1.6; }
-  .price-row .amount { color: var(--teal); font-weight: 800; white-space: nowrap; font-size: 18px; }
-  .pay { font-size: 15px; color: var(--ink-2); margin: 14px 0 0; }
-  dl.facts { margin: 0; }
-  dl.facts div {
-    display: flex;
-    gap: 14px;
-    padding: 13px 0;
-    border-bottom: 1px solid var(--hairline);
-  }
-  dl.facts div:first-child { border-top: 1px solid var(--hairline); }
-  dl.facts dt { flex: 0 0 118px; color: var(--ink-2); font-size: 15px; }
-  dl.facts dd { margin: 0; flex: 1; }
-  ul.list, ol.steps { margin: 0; padding-inline-start: 22px; }
-  ul.list li, ol.steps li { margin-bottom: 10px; }
-  ol.steps { padding-inline-start: 24px; }
-  ol.steps li::marker { color: var(--ink-2); }
-  .cta { margin-top: 10px; }
+  .sub span { white-space: nowrap; }
+
   .btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    min-height: 56px;
-    padding: 14px 22px;
-    border-radius: 12px;
-    background: var(--ink);
-    color: #fff;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 17px;
-    font-family: inherit;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; min-height: 58px; padding: 15px 20px;
+    border-radius: 14px; background: var(--ink); color: #fff;
+    text-decoration: none; font-weight: 700; font-size: 17.5px;
+    font-family: inherit; box-shadow: 0 6px 18px rgba(28,23,25,.16);
   }
-  .btn:active { opacity: .88; }
-  .number { text-align: center; margin: 12px 0 0; color: var(--ink-2); font-size: 15px; }
-  .number bdi { color: var(--ink); font-weight: 700; direction: ltr; unicode-bidi: isolate; }
-  footer {
-    margin-top: 40px;
-    padding-top: 18px;
-    border-top: 1px solid var(--hairline);
-    color: var(--ink-2);
-    font-size: 13.5px;
+  .btn:active { transform: translateY(1px); box-shadow: 0 3px 10px rgba(28,23,25,.16); }
+  .btn .wa { width: 20px; height: 20px; flex: 0 0 20px; }
+  .under-btn { text-align: center; font-size: 13.5px; color: var(--ink-2); margin: 10px 0 0; }
+
+  .card {
+    background: var(--page);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 22px 0 0;
+  }
+  @media (min-width: 760px) { .card { padding: 26px; } }
+
+  .sample-title { font-weight: 700; font-size: 15px; color: var(--ink-2); margin: 0 0 12px; }
+  audio { width: 100%; height: 44px; display: block; }
+  .sample-note { font-size: 13.5px; color: var(--ink-2); margin: 10px 0 0; line-height: 1.7; }
+
+  .ai {
+    border: 1px solid var(--hairline);
+    border-radius: 18px;
+    padding: 16px 18px;
+    margin: 18px 0 0;
+    font-size: 15px;
     line-height: 1.8;
+    color: var(--ink-2);
+    background: var(--page);
+  }
+  .ai strong { color: var(--ink); display: block; margin-bottom: 4px; font-size: 15.5px; }
+
+  h2 {
+    font-size: 22px; font-weight: 900; margin: 34px 0 14px; line-height: 1.4;
+  }
+  .prices { display: grid; gap: 12px; }
+  @media (min-width: 620px) { .prices { grid-template-columns: repeat(3, 1fr); gap: 14px; } }
+  .price {
+    background: var(--page); border-radius: 18px; padding: 18px;
+    border: 1px solid var(--hairline);
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .price.best { border: 1.5px solid var(--teal); background: var(--teal-soft); }
+  .price .len { font-weight: 700; font-size: 16px; }
+  .price .amt { font-size: 30px; font-weight: 900; color: var(--teal); line-height: 1.3; margin-top: 2px; }
+  .price .amt small { font-size: 15px; font-weight: 700; color: var(--ink-2); margin-inline-start: 4px; }
+  .price .desc { font-size: 14px; color: var(--ink-2); line-height: 1.7; }
+  .price .tag {
+    align-self: flex-start; font-size: 12px; font-weight: 700; color: var(--teal);
+    background: #fff; border: 1px solid var(--teal); border-radius: 999px;
+    padding: 2px 10px; margin-bottom: 6px;
+  }
+  .fine { font-size: 14px; color: var(--ink-2); margin: 14px 0 0; line-height: 1.8; }
+
+  ol.steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+  ol.steps li {
+    position: relative; padding: 0 46px 0 0; margin: 0 0 16px;
+    counter-increment: s; font-size: 16.5px; line-height: 1.8;
+  }
+  ol.steps li::before {
+    content: counter(s);
+    position: absolute; inset-inline-start: 0; top: 2px;
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--page); border: 1px solid var(--hairline);
+    color: var(--ink); font-weight: 700; font-size: 14px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  ol.steps li b { font-weight: 700; }
+
+  .closing { padding: 30px 0 44px; }
+  .closing .btn { margin-top: 6px; }
+  footer {
+    border-top: 1px solid var(--hairline);
+    padding: 18px 0 40px; margin-top: 6px;
+    font-size: 13px; color: var(--ink-2); line-height: 1.8;
   }
 </style>
 </head>
 <body>
-<main class="page">
 
-  <h1>تعليق صوتي عربي</h1>
-  <p class="fact">عينة مجانية 20 ثانية قبل الدفع</p>
-  <p class="lead">ابعت النص، وخد تعليق صوتي عربي جاهز في نفس اليوم.</p>
+<header class="top">
+  <div class="wrap">
+    <div class="mark"><span class="dot"></span> تعليق صوتي عربي</div>
 
-  <img class="hero" src="mic.jpg" alt="ميكروفون استوديو أسود على خلفية فاتحة" width="900" height="900">
-  <p class="caption">صورة توضيحية.</p>
+    <h1>تعليق صوتي عربي <em>جاهز في نفس اليوم</em></h1>
+    <p class="sub"><span>فصحى أو مصري</span> · <span>عينة مجانية 20 ثانية</span> · <span>من 250 جنيه</span></p>
 
-  <section class="note">
-    <strong>الصوت ذكاء اصطناعي، مش صوت إنسان</strong>
-    <p>الصوت اللي بتسمعه متولّد بالذكاء الاصطناعي. مفيش شخص حقيقي بيقرا النص، ومش بنقلّد صوت حد. لو محتاج صوت إنسان حقيقي، الخدمة دي مش هتناسبك.</p>
+    <a class="btn" href="https://wa.me/201114978023?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%A9+%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%82+%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D9%8A+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A.+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D9%85%D9%84+%D8%B9%D9%8A%D9%86%D8%A9+%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9+20+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9+%D9%85%D9%86+%D9%86%D8%B5+%D8%B9%D9%86%D8%AF%D9%8A." rel="noopener">
+      <svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.03.24-3.47-.72-2.94-1.16-4.78-4.2-4.92-4.4-.14-.2-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.97.88 2.11.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.94.93.29.14.48.21.55.33.07.12.07.7-.17 1.38Z"/></svg>
+      اطلب عينة مجانية على واتساب
+    </a>
+    <p class="under-btn">عينة 20 ثانية قبل أي دفع</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="card">
+    <p class="sample-title">اسمع عينة من الشغل</p>
+    <audio controls preload="metadata" src="sample.mp3">
+      متصفحك مش بيدعم تشغيل الصوت. <a href="sample.mp3">حمّل العينة</a>.
+    </audio>
+    <p class="sample-note">عينة قصيرة بصوت AI. ابعتلي نصك وهعملك عينة من نصك إنت، مجانًا.</p>
   </section>
+
+  <p class="ai"><strong>الصوت ده ذكاء اصطناعي، مش صوت إنسان</strong>
+    الصوت متولّد بالذكاء الاصطناعي: مفيش شخص حقيقي بيقرا النص، ومش بنقلّد صوت حد. لو محتاج صوت إنسان حقيقي، الخدمة دي مش هتناسبك.</p>
 
   <h2>الأسعار</h2>
   <div class="prices">
-    <div class="price-row">
-      <div class="what">حتى 3 دقايق<span class="sub">العرض الأساسي</span></div>
-      <div class="amount">250 جنيه</div>
+    <div class="price">
+      <div class="len">حتى 3 دقايق</div>
+      <div class="amt">250<small>جنيه</small></div>
+      <div class="desc">العرض الأساسي</div>
     </div>
-    <div class="price-row">
-      <div class="what">حتى 10 دقايق<span class="sub">للمحاضرات والفيديوهات الطويلة</span></div>
-      <div class="amount">600 جنيه</div>
+    <div class="price best">
+      <span class="tag">الفئة الأشمل</span>
+      <div class="len">حتى 10 دقايق</div>
+      <div class="amt">600<small>جنيه</small></div>
+      <div class="desc">للمحاضرات والفيديوهات الطويلة</div>
     </div>
-    <div class="price-row">
-      <div class="what">نسخة زيادة<span class="sub">نفس النص بسرعة أو نبرة تانية</span></div>
-      <div class="amount">50 جنيه</div>
+    <div class="price">
+      <div class="len">نسخة زيادة</div>
+      <div class="amt">50<small>جنيه</small></div>
+      <div class="desc">نفس النص بسرعة أو نبرة تانية</div>
     </div>
   </div>
-  <p class="pay">الدفع على محفظة اتصالات كاش، وبعد ما توافق على العينة بس. مفيش أي دفع قبل كده.</p>
-
-  <h2>اللي بتستلمه</h2>
-  <dl class="facts">
-    <div><dt>الصيغة</dt><dd>MP3، وWAV لو طلبت</dd></div>
-    <div><dt>اللهجة</dt><dd>فصحى أو مصري</dd></div>
-    <div><dt>المدة</dt><dd>حتى 3 دقايق في العرض الأساسي، وحتى 10 في الفئة الأكبر</dd></div>
-    <div><dt>التسليم</dt><dd>في نفس اليوم، وأقصى حاجة 24 ساعة</dd></div>
-    <div><dt>تعديل مجاني</dt><dd>واحد: اسم أو رقم اتقرا غلط، أو تغيير السرعة</dd></div>
-  </dl>
-
-  <h2>إيه اللي تبعته</h2>
-  <ul class="list">
-    <li>النص كامل زي ما هو، من غير اختصارات</li>
-    <li>اللهجة اللي عايزها: فصحى أو مصري</li>
-    <li>السرعة: عادي، أسرع، أو أهدى</li>
-    <li>طريقة نطق الأسماء والأرقام الصعبة</li>
-    <li>الصوت هيستخدم فين: يوتيوب، كورس، أو إعلان</li>
-  </ul>
+  <p class="fine">الملف بيوصلك بصيغة <bdi>MP3</bdi>، أو <bdi>WAV</bdi> لو طلبت. تعديل واحد مجاني: اسم أو رقم اتقرا غلط، أو تغيير السرعة. الدفع على محفظة اتصالات كاش، وبعد ما توافق على العينة بس.</p>
 
   <h2>إزاي بيشتغل</h2>
   <ol class="steps">
-    <li>تبعت النص على واتساب.</li>
-    <li>تاخد عينة 20 ثانية مجانًا.</li>
-    <li>توافق على العينة وتدفع على المحفظة.</li>
-    <li>تستلم الملف على واتساب.</li>
+    <li><b>تبعت النص على واتساب</b>، ومعاه اللهجة (فصحى أو مصري) والسرعة، وطريقة نطق أي اسم أو رقم صعب.</li>
+    <li><b>تاخد عينة 20 ثانية مجانًا</b> من نصك إنت، تسمعها قبل أي التزام.</li>
+    <li><b>توافق وتدفع على المحفظة</b> بعد ما تعجبك العينة.</li>
+    <li><b>تستلم الملف</b> على واتساب في نفس اليوم، وأقصى حاجة 24 ساعة.</li>
   </ol>
 
-  <h2>اطلب عينة</h2>
-  <p>ابعت النص على واتساب وهرد عليك بعينة 20 ثانية، تسمعها وتقرر.</p>
-  <div class="cta">
-    <a class="btn" href="https://wa.me/201114978023?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%A9+%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%82+%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D9%8A+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A.+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D9%85%D9%84+%D8%B9%D9%8A%D9%86%D8%A9+%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9+20+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9+%D9%85%D9%86+%D9%86%D8%B5+%D8%B9%D9%86%D8%AF%D9%8A." rel="noopener">اطلب عينة على واتساب</a>
-  </div>
-  <p class="number">الرقم على واتساب: <bdi>+20 111 497 8023</bdi></p>
+</div>
 
+<div class="wrap closing">
+  <a class="btn" href="https://wa.me/201114978023?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%A9+%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%82+%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D9%8A+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A.+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D9%85%D9%84+%D8%B9%D9%8A%D9%86%D8%A9+%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9+20+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9+%D9%85%D9%86+%D9%86%D8%B5+%D8%B9%D9%86%D8%AF%D9%8A." rel="noopener">
+    <svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.03.24-3.47-.72-2.94-1.16-4.78-4.2-4.92-4.4-.14-.2-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.97.88 2.11.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.94.93.29.14.48.21.55.33.07.12.07.7-.17 1.38Z"/></svg>
+    اطلب عينة مجانية على واتساب
+  </a>
+  <p class="under-btn">الرقم على واتساب: <bdi dir="ltr">+20 111 497 8023</bdi></p>
+</div>
+
+<div class="wrap">
   <footer>الأسعار والشروط دي محدّثة 18 ديسمبر 2026. مفيش أي دفع بيحصل من الصفحة دي.</footer>
+</div>
 
-</main>
 </body>
 </html>
