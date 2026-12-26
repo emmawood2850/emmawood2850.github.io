@@ -78,6 +78,8 @@
 
   .sample-title { font-weight: 700; font-size: 15px; color: var(--ink-2); margin: 0 0 12px; }
   audio { width: 100%; height: 44px; display: block; }
+  .sample-item { margin: 0 0 14px; }
+  .sample-label { font-size: 14.5px; font-weight: 700; color: var(--ink); margin: 0 0 6px; }
   .sample-note { font-size: 13.5px; color: var(--ink-2); margin: 10px 0 0; line-height: 1.7; }
 
   .ai {
@@ -159,10 +161,28 @@
 
   <section class="card">
     <p class="sample-title">اسمع عينة من الشغل</p>
-    <audio controls preload="metadata" src="sample.mp3">
-      متصفحك مش بيدعم تشغيل الصوت. <a href="sample.mp3">حمّل العينة</a>.
-    </audio>
-    <p class="sample-note">عينة قصيرة بصوت AI. ابعتلي نصك وهعملك عينة من نصك إنت، مجانًا.</p>
+    <div class="sample-item">
+      <p class="sample-label">قصة — فصحى</p>
+      <audio controls preload="metadata" src="story-fusha.mp3">
+        متصفحك مش بيدعم تشغيل الصوت. <a href="story-fusha.mp3">حمّل العينة</a>.
+      </audio>
+    </div>
+
+    <div class="sample-item">
+      <p class="sample-label">إعلان — مصري</p>
+      <audio controls preload="metadata" src="ad-masri.mp3">
+        متصفحك مش بيدعم تشغيل الصوت. <a href="ad-masri.mp3">حمّل العينة</a>.
+      </audio>
+    </div>
+
+    <div class="sample-item">
+      <p class="sample-label">شرح — مصري</p>
+      <audio controls preload="metadata" src="explainer-masri.mp3">
+        متصفحك مش بيدعم تشغيل الصوت. <a href="explainer-masri.mp3">حمّل العينة</a>.
+      </audio>
+    </div>
+
+    <p class="sample-note">تلات عينات بصوت AI: قصة بالفصحى، وإعلان وشرح بالمصري. ابعتلي نصك وهعملك عينة من نصك إنت، مجانًا.</p>
   </section>
 
   <p class="ai"><strong>الصوت ده ذكاء اصطناعي، مش صوت إنسان</strong>
